@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <privapp-permissions package="com.graphium.contacts">
+    
+        <permission name="android.permission.GET_ACCOUNTS_PRIVILEGED"/>
+        <permission name="com.android.voicemail.permission.READ_VOICEMAIL"/>
+        
+    <permission name="android.permission.READ_CONTACTS" />
+    <permission name="android.permission.WRITE_CONTACTS" />
+    <permission name="android.permission.CALL_PHONE" />
+    <permission name="android.permission.READ_PHONE_STATE" />
+    </privapp-permissions>
+</permissions>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <privapp-permissions package="com.graphium.dialer">
+    <permission name="android.permission.CAPTURE_AUDIO_OUTPUT" />
+    <permission name="android.permission.CONTROL_INCALL_EXPERIENCE" />
+    <permission name="android.permission.CALL_PHONE" />
+    <permission name="android.permission.READ_PHONE_STATE" />
+    <permission name="android.permission.READ_CONTACTS" />
+    <permission name="android.permission.WRITE_CONTACTS" />
+    <permission name="android.permission.READ_CALL_LOG" />
+    <permission name="android.permission.WRITE_CALL_LOG" />
+    <permission name="android.permission.BIND_INCALL_SERVICE" />
+    <permission name="android.permission.POST_NOTIFICATIONS" />
+    <permission name="android.permission.MANAGE_ONGOING_CALLS" />
+    <permission name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <permission name="android.permission.FOREGROUND_SERVICE" />
+    <permission name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+    <permission name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <permission name="android.permission.RECORD_AUDIO" />
+    <permission name="android.permission.WAKE_LOCK" />
+    </privapp-permissions>
+</permissions>

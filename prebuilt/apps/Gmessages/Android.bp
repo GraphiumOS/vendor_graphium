@@ -1,0 +1,33 @@
+// GraphiumOS prebuilt app, included by vendor/graphium/config/common.mk
+
+android_app_import {
+    name: "G_messages",
+    apk: "messages.apk",
+    certificate: "platform",
+    overrides: ["Messaging"],
+    privileged: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    required: [
+        "privapp-permissions_g_messages",
+        "config_g_messages",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions_g_messages",
+    src: "privapp-permissions.xml",
+    filename: "privapp-permissions_g_messages.xml",
+    sub_dir: "permissions",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "config_g_messages",
+    src: "config.xml",
+    filename: "config_g_messages.xml",
+    sub_dir: "sysconfig",
+    product_specific: true,
+}

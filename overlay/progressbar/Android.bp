@@ -1,0 +1,27 @@
+// GraphiumOS progress bar styles: framework overlays of the progress bar height and corner
+// radius, in the "org.graphium.overlay.progress_bar" category; one at a time is enabled from
+// Graphium > Extra features > Looks > Progress bar style.
+
+runtime_resource_overlay {
+    name: "GraphiumProgressBarThin",
+    resource_dirs: ["Thin/res"],
+    manifest: "Thin/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "GraphiumProgressBarThick",
+    resource_dirs: ["Thick/res"],
+    manifest: "Thick/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "GraphiumProgressBarSquare",
+    resource_dirs: ["Square/res"],
+    manifest: "Square/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}

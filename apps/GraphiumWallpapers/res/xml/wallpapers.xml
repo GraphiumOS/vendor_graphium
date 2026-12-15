@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The GraphiumOS wallpapers shown in Wallpaper & style. -->
+<wallpapers>
+    <category id="graphium" title="@string/category_title" thumbnail="@drawable/wall_graphium_thumb">
+        <static-wallpaper id="wall_graphium" src="@drawable/wall_graphium" thumbnail="@drawable/wall_graphium_thumb" title="@string/wall_graphium" />
+        <static-wallpaper id="wall_black" src="@drawable/wall_black" thumbnail="@drawable/wall_black_thumb" title="@string/wall_black" />
+        <static-wallpaper id="wall_blue" src="@drawable/wall_blue" thumbnail="@drawable/wall_blue_thumb" title="@string/wall_blue" />
+        <static-wallpaper id="wall_purple" src="@drawable/wall_purple" thumbnail="@drawable/wall_purple_thumb" title="@string/wall_purple" />
+        <static-wallpaper id="wall_yellow" src="@drawable/wall_yellow" thumbnail="@drawable/wall_yellow_thumb" title="@string/wall_yellow" />
+        <static-wallpaper id="wall_black_2" src="@drawable/wall_black_2" thumbnail="@drawable/wall_black_2_thumb" title="@string/wall_black_2" />
+        <static-wallpaper id="wall_green" src="@drawable/wall_green" thumbnail="@drawable/wall_green_thumb" title="@string/wall_green" />
+        <static-wallpaper id="wall_white" src="@drawable/wall_white" thumbnail="@drawable/wall_white_thumb" title="@string/wall_white" />
+        <static-wallpaper id="wall_black_3" src="@drawable/wall_black_3" thumbnail="@drawable/wall_black_3_thumb" title="@string/wall_black_3" />
+        <static-wallpaper id="wall_green_2" src="@drawable/wall_green_2" thumbnail="@drawable/wall_green_2_thumb" title="@string/wall_green_2" />
+        <static-wallpaper id="wall_grey" src="@drawable/wall_grey" thumbnail="@drawable/wall_grey_thumb" title="@string/wall_grey" />
+        <static-wallpaper id="wall_white_2" src="@drawable/wall_white_2" thumbnail="@drawable/wall_white_2_thumb" title="@string/wall_white_2" />
+    </category>
+</wallpapers>

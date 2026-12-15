@@ -1,0 +1,10 @@
+// GraphiumOS overrides of Telecom (com.android.telecom), as a runtime resource overlay.
+// Included by vendor/graphium/config/common.mk.
+
+runtime_resource_overlay {
+    name: "GraphiumTelecomOverlay",
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}

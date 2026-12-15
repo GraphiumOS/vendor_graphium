@@ -1,0 +1,9 @@
+// The GraphiumOS wallpapers for Wallpaper & style (resources only). The first one is also the
+// default wallpaper, set by GraphiumFrameworkOverlay.
+android_app {
+    name: "GraphiumWallpapers",
+    sdk_version: "current",
+    product_specific: true,
+    // the pictures are already compressed JPEGs
+    aaptflags: ["-0", ".jpg"],
+}

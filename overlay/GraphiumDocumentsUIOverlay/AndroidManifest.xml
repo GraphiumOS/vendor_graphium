@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  GraphiumOS overrides of DocumentsUI. At boot DocumentsUI reads is_launcher_enabled from the one
+  preinstalled overlay of it, and hides its "Files" launcher icon: Gdocumentui is the Files app, and
+  DocumentsUI keeps working as the file picker of other apps.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.graphium.overlay.documentsui">
+    <overlay
+        android:targetPackage="com.android.documentsui"
+        android:isStatic="true"
+        android:priority="10" />
+</manifest>

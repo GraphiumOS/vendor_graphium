@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- System font: Roboto Condensed. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.graphium.font.condensed">
+    <application android:label="Roboto Condensed" android:hasCode="false" />
+    <overlay
+        android:targetPackage="android"
+        android:category="android.theme.customization.font" />
+</manifest>

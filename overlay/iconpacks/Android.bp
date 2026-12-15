@@ -1,0 +1,11 @@
+// GraphiumOS icon packs: overlays in the "android.theme.customization.icon_pack.*" categories that
+// SystemUI's theme overlays apply. Each pack replaces some icons; all others stay the stock ones.
+// Chosen in Graphium > Extra features > Looks > System icons.
+
+runtime_resource_overlay {
+    name: "GraphiumIconPackPixelSystemUI",
+    resource_dirs: ["PixelSystemUI/res"],
+    manifest: "PixelSystemUI/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    GraphiumOS defaults of the framework (android). The GraphiumOS apps replace (override) AOSP
+    Dialer and Messaging, so the default dialer and SMS app must name them: otherwise a new device
+    has no default dialer or SMS app until the user picks one. The Telecom class names are in
+    GraphiumTelecomOverlay: one overlay applies to one package only.
+-->
+<resources>
+    <string name="config_defaultDialer" translatable="false">com.graphium.dialer</string>
+    <string name="config_defaultSms" translatable="false">com.graphium.messages</string>
+
+    <!-- Dark theme on a new device (2 = dark). A user's own choice is kept. -->
+    <integer name="config_defaultNightMode">2</integer>
+
+
+</resources>

@@ -1,0 +1,51 @@
+// GraphiumOS system fonts: framework overlays of the font family resources, in the
+// "android.theme.customization.font" category that SystemUI's theme overlays apply.
+// Chosen in Graphium > Extra features > System font.
+
+runtime_resource_overlay {
+    name: "GraphiumFontSerif",
+    resource_dirs: ["Serif/res"],
+    manifest: "Serif/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "GraphiumFontCondensed",
+    resource_dirs: ["Condensed/res"],
+    manifest: "Condensed/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "GraphiumFontRobotoFlex",
+    resource_dirs: ["RobotoFlex/res"],
+    manifest: "RobotoFlex/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "GraphiumFontSourceSans",
+    resource_dirs: ["SourceSans/res"],
+    manifest: "SourceSans/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "GraphiumFontMono",
+    resource_dirs: ["Mono/res"],
+    manifest: "Mono/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "GraphiumFontCasual",
+    resource_dirs: ["Casual/res"],
+    manifest: "Casual/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}

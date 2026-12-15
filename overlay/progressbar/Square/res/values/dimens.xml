@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="progress_bar_height_material">4dp</dimen>
+    <dimen name="config_progressBarCornerRadius">0dp</dimen>
+</resources>

@@ -1,0 +1,33 @@
+// GraphiumOS prebuilt app, included by vendor/graphium/config/common.mk
+
+android_app_import {
+    name: "G_calculator",
+    apk: "calculator.apk",
+    certificate: "platform",
+    overrides: ["ExactCalculator"],
+    privileged: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    required: [
+        "privapp-permissions_g_calculator",
+        "config_g_calculator",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions_g_calculator",
+    src: "privapp-permissions.xml",
+    filename: "privapp-permissions_g_calculator.xml",
+    sub_dir: "permissions",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "config_g_calculator",
+    src: "config.xml",
+    filename: "config_g_calculator.xml",
+    sub_dir: "sysconfig",
+    product_specific: true,
+}

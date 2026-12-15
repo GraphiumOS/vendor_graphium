@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Progress bar style: Thin. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.graphium.progressbar.thin">
+    <application android:label="Thin" android:hasCode="false" />
+    <overlay
+        android:targetPackage="android"
+        android:category="org.graphium.overlay.progress_bar" />
+</manifest>

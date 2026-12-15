@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  "Pixel" icon pack for SystemUI: Material icons on the quick settings tiles and in the status
+  bar. Only these icons are
+  replaced; every other icon stays the stock one.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.graphium.iconpack.pixel.systemui">
+    <application android:label="Pixel" android:hasCode="false" />
+    <overlay
+        android:targetPackage="com.android.systemui"
+        android:category="android.theme.customization.icon_pack.systemui" />
+</manifest>

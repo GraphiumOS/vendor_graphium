@@ -1,0 +1,9 @@
+// The release notes shown by the "What's new" card at the top of Settings.
+// Edit whats_new.txt for each release (tools: gen_whats_new.sh makes a first draft from commits).
+prebuilt_etc {
+    name: "GraphiumWhatsNew",
+    src: "whats_new.txt",
+    filename: "whats_new.txt",
+    sub_dir: "graphium",
+    system_ext_specific: true,
+}

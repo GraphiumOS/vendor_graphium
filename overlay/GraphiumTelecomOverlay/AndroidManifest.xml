@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  GraphiumOS defaults of Telecom: the in-call service and dialer of the GraphiumOS Phone app.
+  Telecom reads its configuration from com.android.server.telecom.resources (in the telephony
+  module), not from com.android.telecom. Telecom makes its system dialer from the framework's
+  config_defaultDialer (com.graphium.dialer, GraphiumFrameworkOverlay) and incall_default_class
+  from here: both must name the Phone app, or no call screen appears.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.graphium.overlay.telecom">
+    <overlay
+        android:targetPackage="com.android.server.telecom.resources"
+        android:targetName="TelecomLibCustomization"
+        android:isStatic="true"
+        android:priority="10" />
+</manifest>

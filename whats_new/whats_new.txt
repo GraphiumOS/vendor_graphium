@@ -1,0 +1,10 @@
+id: 2026121404 (2026-12-14 18:20)
+- Settings: add Dynamic Island toggles for Recorder, Updates, Automation, Firewall, Ringer, Airplane, Battery Saver & NFC
+- graphium: update whats_new.txt for 2026121401 release
+- DynamicIsland: add Grecorder, Updates, Automation, Firewall, Ringer, Airplane, Battery Saver & NFC pills
+- graphium: remove Gdesign from PRODUCT_PACKAGES and app_updates.conf
+- Settings: switch homepage view via System|Graphium segment and reorganize Graphium settings
+- Firewall: redesign in Jetpack Compose as GraphiumOS per-app privacy & control hub
+- Gwidgets: add 11 configurable task widgets with click intents & long-press settings
+- Launcher3: reserve Hotseat top headroom so hardware-layer transitions never clip upper dock
+- Gdocumentui: opaque full-screen viewers, tap-to-fullscreen, and document-wide multi-page PDF zoom (v1.0.1)

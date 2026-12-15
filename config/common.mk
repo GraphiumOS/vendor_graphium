@@ -1,0 +1,81 @@
+#
+# GraphiumOS common product configuration.
+#
+# Inherited by every product through build/make/target/product/aosp_product.mk
+# (emulator, Pixels such as frankel, and any other device), so devices don't
+# need to include anything themselves.
+#
+
+# Default dialer and SMS app: the GraphiumOS apps below.
+PRODUCT_PACKAGES += \
+    GraphiumFrameworkOverlay \
+    GraphiumTelecomOverlay
+
+# The GraphiumOS wallpapers in Wallpaper & style (the default one is set by the overlay above)
+PRODUCT_PACKAGES += \
+    GraphiumWallpapers
+
+# GraphiumOS independently updatable apps (/product + /system_ext, per-app signing keys in keys/apps/).
+# Registered in vendor/graphium/config/app_updates.conf and updated via GraphiumAppStore
+# (fork of GrapheneOS/AppStore supporting both GrapheneOS and GraphiumOS repositories).
+# They replace the prebuilts in vendor/graphium/prebuilt/apps (G_*), which they override.
+PRODUCT_PACKAGES += \
+    GraphiumAppStore \
+    Gcalculator \
+    Gcalendar \
+    Gclock \
+    Gcontacts \
+    Gdialer \
+    Gdocumentui \
+    Ggallery \
+    Gmessages \
+    Gmusicplayer \
+    Gnotes \
+    Grecorder \
+    Gwidgets \
+    MediaPlayer
+
+# GraphiumOS OS-coupled /system_ext apps (platform-signed; updated via OS OTA):
+# - Gterminal: talks to termd (/dev/socket/termd) under platform_app_all SELinux policy.
+# - Firewall: sharedUserId="android.uid.system".
+# - AutomationApp: uses custom android.app.automation framework service.
+PRODUCT_PACKAGES += \
+    Gterminal \
+    Firewall
+
+# AutomationApp needs the Automation framework service (android.app.automation)
+# in frameworks/base. Only include it when the framework provides it, so that
+# builds from frameworks/base branches without it don't fail.
+ifneq ($(wildcard frameworks/base/core/java/android/app/automation/AutomationManager.java),)
+PRODUCT_PACKAGES += \
+    AutomationApp
+endif
+
+# Release notes for the "What's new" card in Settings (vendor/graphium/whats_new).
+PRODUCT_PACKAGES += \
+    GraphiumWhatsNew
+
+
+# System fonts for Graphium > Extra features > System font (overlay/fonts).
+PRODUCT_PACKAGES += \
+    GraphiumFontSerif \
+    GraphiumFontCondensed \
+    GraphiumFontRobotoFlex \
+    GraphiumFontSourceSans \
+    GraphiumFontMono \
+    GraphiumFontCasual
+
+# Progress bar styles for Graphium > Extra features > Looks (overlay/progressbar).
+PRODUCT_PACKAGES += \
+    GraphiumProgressBarThin \
+    GraphiumProgressBarThick \
+    GraphiumProgressBarSquare
+
+# Icon packs for Graphium > Extra features > Looks > System icons (overlay/iconpacks).
+PRODUCT_PACKAGES += \
+    GraphiumIconPackPixelSystemUI
+
+# Hide the launcher icon of the system file picker (DocumentsUI): Gdocumentui is the Files app.
+# DocumentsUI itself stays, as other apps need it to pick files.
+PRODUCT_PACKAGES += \
+    GraphiumDocumentsUIOverlay

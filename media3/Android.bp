@@ -1,0 +1,41 @@
+// Media3 (ExoPlayer and its player view) for GraphiumOS apps.
+//
+// The Media3 prebuilts (prebuilts/misc/common/androidx-media3) list who may depend on them, and
+// that list is generated, so it is not edited. Modules under //vendor are on it: this library
+// depends on Media3 for the apps that play media, and is visible only to those.
+
+android_library {
+    name: "graphium-media3",
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    // The same as the apps that use it (Media3 itself supports much older versions).
+    min_sdk_version: "33",
+    static_libs: [
+        "androidx.media3.media3-common",
+        "androidx.media3.media3-exoplayer",
+        "androidx.media3.media3-ui",
+    ],
+    visibility: [
+        "//packages/apps/Gdocumentui",
+        "//packages/apps/Gfiles",
+        "//packages/apps/Ggallery",
+        "//packages/apps/Gmusicplayer",
+        "//packages/apps/MediaPlayer",
+    ],
+}
+
+android_library {
+    name: "graphium-media3-session",
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "33",
+    static_libs: [
+        "androidx.media3.media3-common",
+        "androidx.media3.media3-exoplayer",
+        "androidx.media3.media3-session",
+        "androidx.media3.media3-ui",
+    ],
+    visibility: [
+        "//packages/apps/Gmusicplayer",
+    ],
+}
