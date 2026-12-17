@@ -1,10 +1,8 @@
-id: 2026121700 (2026-12-17 06:26)
-- GraphiumOS: SystemUI: configure the default QS tall tiles and folder
-- GraphiumOS: SystemUI: open full quick settings like a control center
-- GraphiumOS: SystemUI: show the level in the QS slider icons
-- GraphiumOS: SystemUI: add iOS-style QS folder, tall tiles and slider tiles
-- Added folder ui and collections in home/other pages.
-- Gclock: pick an alarm's sound with the same sheet as the default sound
-- Gclock: version 1.0.3
-- Gclock: equal width Delete, Duplicate and Save buttons in the alarm editor
-- Gclock: version 1.0.2
+id: 2026121701 (2026-12-17 18:35)
+- GraphiumOS: Gclock: give the local clock card the glass look
+- GraphiumOS: Grecorder: ignore actions while a recording is being saved
+- GraphiumOS: Gwidgets: bold minutes in Graphium Glass Horizon
+- GraphiumOS: Launcher3: add Gfolder, a glass large folder, and split swipe down
+- GraphiumOS: Settings: add quick settings glass sliders
+- GraphiumOS: SystemUI: glass quick settings with a movable folder
+- GraphiumOS: update whats_new for 2026121700
