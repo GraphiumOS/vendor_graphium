@@ -1,5 +1,10 @@
-id: 2026121600 (2026-12-16 10:23)
-- GraphiumOS: enable App Lock by default
-- Launcher3: add Graphium Glass Horizon as default widget at top of home page
-- Launcher3: improve app long press menu item in column of 2 menus , add app lock menu , home log press menu width adjustment.
-- Updator: improve download event in background.
+id: 2026121700 (2026-12-17 06:26)
+- GraphiumOS: SystemUI: configure the default QS tall tiles and folder
+- GraphiumOS: SystemUI: open full quick settings like a control center
+- GraphiumOS: SystemUI: show the level in the QS slider icons
+- GraphiumOS: SystemUI: add iOS-style QS folder, tall tiles and slider tiles
+- Added folder ui and collections in home/other pages.
+- Gclock: pick an alarm's sound with the same sheet as the default sound
+- Gclock: version 1.0.3
+- Gclock: equal width Delete, Duplicate and Save buttons in the alarm editor
+- Gclock: version 1.0.2
