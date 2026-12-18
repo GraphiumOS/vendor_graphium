@@ -1,8 +1,6 @@
-id: 2026121701 (2026-12-17 18:35)
-- GraphiumOS: Gclock: give the local clock card the glass look
-- GraphiumOS: Grecorder: ignore actions while a recording is being saved
-- GraphiumOS: Gwidgets: bold minutes in Graphium Glass Horizon
-- GraphiumOS: Launcher3: add Gfolder, a glass large folder, and split swipe down
-- GraphiumOS: Settings: add quick settings glass sliders
-- GraphiumOS: SystemUI: glass quick settings with a movable folder
-- GraphiumOS: update whats_new for 2026121700
+id: 2026121801 (2026-12-18 21:44)
+- GraphiumOS: Automation: run options and name suggestions in the save sheet
+- GraphiumOS: Launcher3: zoom the home screen in when the device is unlocked
+- GraphiumOS: Settings: media player size options (tile, single row, hidden)
+- GraphiumOS: SystemUI: USB-C tile, media player tile, folders, dynamic island
+- GraphiumOS: framework: USB-C port settings, Build.isDevBuild(), media tile default
