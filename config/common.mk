@@ -82,10 +82,13 @@ PRODUCT_PACKAGES += \
 
 # Optional bundled APKs (F-Droid, AuroraStore, Play Services, Play Store).
 # Default is true; set INCLUDE_APPS=false to omit them from /sdcard/Download.
+# To download the APKs into vendor/graphium/download/, run from the AOSP root:
+#   ./script/download-apps.py
 INCLUDE_APPS ?= true
 ifeq ($(INCLUDE_APPS),true)
-ifneq ($(wildcard vendor/graphium/download/*.apk),)
+ifeq ($(wildcard vendor/graphium/download/*.apk),)
+$(error Bundled apps not found in vendor/graphium/download/. Run ./script/download-apps.py to download them, or set INCLUDE_APPS=false to build without bundled apps.)
+endif
 PRODUCT_PACKAGES += \
     GraphiumBundledApps
-endif
 endif

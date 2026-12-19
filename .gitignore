@@ -1,2 +1,5 @@
-download/*.apk
-download/*/*.apk
+download/*
+!download/Android.bp
+whats_new/
+README.md
+FEATURES.md

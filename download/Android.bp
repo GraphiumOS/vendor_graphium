@@ -1,3 +1,11 @@
+// Bundles F-Droid, Aurora Store, Google Play Services, and Google Play Store
+// into /product/etc/graphium_apps.zip when INCLUDE_APPS=true (default).
+//
+// Populate vendor/graphium/download/ before building by running:
+//   ./script/download-apps.py
+// Or exclude bundled apps from the build with:
+//   INCLUDE_APPS=false m ...
+
 genrule {
     name: "graphium_apps_zip",
     tools: ["soong_zip"],
