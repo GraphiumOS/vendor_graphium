@@ -79,3 +79,13 @@ PRODUCT_PACKAGES += \
 # DocumentsUI itself stays, as other apps need it to pick files.
 PRODUCT_PACKAGES += \
     GraphiumDocumentsUIOverlay
+
+# Optional bundled APKs (F-Droid, AuroraStore, Play Services, Play Store).
+# Default is true; set INCLUDE_APPS=false to omit them from /sdcard/Download.
+INCLUDE_APPS ?= true
+ifeq ($(INCLUDE_APPS),true)
+ifneq ($(wildcard vendor/graphium/download/*.apk),)
+PRODUCT_PACKAGES += \
+    GraphiumBundledApps
+endif
+endif

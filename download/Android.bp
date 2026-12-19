@@ -1,0 +1,17 @@
+genrule {
+    name: "graphium_apps_zip",
+    tools: ["soong_zip"],
+    srcs: [
+        "*.apk",
+        "*/*.apk",
+    ],
+    out: ["graphium_apps.zip"],
+    cmd: "$(location soong_zip) -o $(out) -C vendor/graphium/download -D vendor/graphium/download",
+}
+
+prebuilt_etc {
+    name: "GraphiumBundledApps",
+    src: ":graphium_apps_zip",
+    filename: "graphium_apps.zip",
+    product_specific: true,
+}

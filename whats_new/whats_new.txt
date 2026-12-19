@@ -1,6 +1,6 @@
-id: 2026121801 (2026-12-18 21:44)
-- GraphiumOS: Automation: run options and name suggestions in the save sheet
-- GraphiumOS: Launcher3: zoom the home screen in when the device is unlocked
-- GraphiumOS: Settings: media player size options (tile, single row, hidden)
-- GraphiumOS: SystemUI: USB-C tile, media player tile, folders, dynamic island
-- GraphiumOS: framework: USB-C port settings, Build.isDevBuild(), media tile default
+id: 2026121900 (2026-12-19 17:48)
+- Gmusicplayer: drop the session when closed while paused
+- GraphiumOS: Launcher3: fix duplicate package line in UnlockZoomAnimator
+- GraphiumOS: Settings: remove the media player size option
+- GraphiumOS: SystemUI: media tile beside the folder, full brightness on manual, QS rows
+- GraphiumOS: update whats_new for 2026121801
