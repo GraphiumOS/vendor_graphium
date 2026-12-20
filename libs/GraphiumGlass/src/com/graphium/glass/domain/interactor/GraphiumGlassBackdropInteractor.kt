@@ -17,6 +17,7 @@ package com.graphium.glass.domain.interactor
 
 import android.content.Context
 import android.os.Handler
+import com.graphium.glass.GraphiumGlassStyle
 import com.graphium.glass.data.repository.GraphiumGlassBackdropSettingsRepository
 import com.graphium.glass.model.GraphiumGlassBackdropSettingsModel
 import com.graphium.glass.model.GraphiumGlassBackdropSettingsSpec
@@ -44,9 +45,12 @@ internal class GraphiumGlassBackdropInteractor(
             )
         }
         val radius = repository.secureFloat(spec.radiusKey, defaultRadius)
+        // Clear keeps the same controls but blurs less than Frosted.
+        val styleScale =
+            if (repository.glassStyle() == GraphiumGlassStyle.CLEAR) CLEAR_RADIUS_SCALE else 1f
         return GraphiumGlassBackdropSettingsModel(
             enabled = true,
-            blurRadiusPx = overrides.resolveRadius(appContext, radius.sanitize(maxRadius)),
+            blurRadiusPx = overrides.resolveRadius(appContext, radius.sanitize(maxRadius)) * styleScale,
             customization = overrides,
         )
     }
@@ -67,6 +71,8 @@ internal class GraphiumGlassBackdropInteractor(
     }
 
     companion object {
+        private const val CLEAR_RADIUS_SCALE = 0.5f
+
         fun maxBlurRadiusPx(context: Context): Float {
             return GraphiumGlassBackdropSettingsRepository.maxBlurRadiusPx(context)
         }

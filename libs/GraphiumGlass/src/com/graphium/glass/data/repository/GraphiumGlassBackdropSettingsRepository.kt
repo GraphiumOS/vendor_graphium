@@ -24,6 +24,7 @@ import android.os.Looper
 import android.os.UserHandle
 import android.provider.Settings
 import com.graphium.glass.GraphiumGlassProperties
+import com.graphium.glass.GraphiumGlassStyle
 import com.graphium.glass.R
 import com.graphium.glass.model.GraphiumGlassBackdropSettingsSpec
 import com.graphium.glass.model.GraphiumGlassBackdropSettingsSubscription
@@ -52,7 +53,14 @@ internal class GraphiumGlassBackdropSettingsRepository(
         handler,
     )
 
+    /** 0 = off (stock look), 1 = Clear, 2 = Frosted (default). */
+    fun glassStyle(): Int = globalSettings.getInt(
+        GraphiumGlassStyle.KEY,
+        GraphiumGlassStyle.DEFAULT,
+    )
+
     fun globalBlurEnabled(): Boolean {
+        if (glassStyle() == GraphiumGlassStyle.OFF) return false
         return globalSettings.getInt(
             Settings.Global.DISABLE_WINDOW_BLURS,
             if (GraphiumGlassProperties.defaultGlobalBlurEnabled) 0 else 1,
@@ -93,6 +101,7 @@ internal class GraphiumGlassBackdropSettingsRepository(
     private fun uris(spec: GraphiumGlassBackdropSettingsSpec): List<Uri> {
         return buildList {
             add(globalSettings.getUri(Settings.Global.DISABLE_WINDOW_BLURS))
+            add(globalSettings.getUri(GraphiumGlassStyle.KEY))
             spec.enabledKey?.let { add(enabledSettings(spec).getUri(it)) }
             add(secureSettings.getUri(spec.radiusKey))
         }.distinct()
