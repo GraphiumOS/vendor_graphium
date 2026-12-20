@@ -32,6 +32,7 @@ PRODUCT_PACKAGES += \
     Gmusicplayer \
     Gnotes \
     Grecorder \
+    Gtasks \
     Gwidgets \
     MediaPlayer
 
