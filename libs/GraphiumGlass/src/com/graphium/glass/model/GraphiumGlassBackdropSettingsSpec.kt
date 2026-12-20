@@ -41,8 +41,8 @@ data class GraphiumGlassBackdropSettingsSpec internal constructor(
         )
 
         private val DIALOG = SYSTEM.copy(
-            enabledKey = Settings.System.DIALOG_BLUR_ENABLED,
-            enabledSettingsType = SettingsType.SYSTEM,
+            enabledKey = "graphium_glass_dialog_enabled",
+            enabledSettingsType = SettingsType.GLOBAL,
         )
 
         @JvmStatic
