@@ -2,10 +2,10 @@
 <resources
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
-    <color name="graphium_glass_surface_effect_0">@androidprv:color/surface_effect_0</color>
-    <color name="graphium_glass_surface_effect_1">@androidprv:color/surface_effect_1</color>
-    <color name="graphium_glass_surface_effect_2">@androidprv:color/surface_effect_2</color>
-    <color name="graphium_glass_surface_effect_3">@androidprv:color/surface_effect_3</color>
+    <color name="graphium_glass_surface_effect_0">@androidprv:color/customColorSurfaceEffect0</color>
+    <color name="graphium_glass_surface_effect_1">@androidprv:color/customColorSurfaceEffect1</color>
+    <color name="graphium_glass_surface_effect_2">@androidprv:color/customColorSurfaceEffect2</color>
+    <color name="graphium_glass_surface_effect_3">@androidprv:color/customColorSurfaceEffect3</color>
     <color name="graphium_glass_fallback">@androidprv:color/materialColorSurfaceContainer</color>
     <color name="graphium_glass_surface_bright_expressive">@android:color/system_neutral1_50</color>
     <color name="graphium_glass_surface_container_expressive">@android:color/system_accent2_100</color>
