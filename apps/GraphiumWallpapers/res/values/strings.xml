@@ -13,4 +13,14 @@
     <string name="wall_green_2" translatable="false">Green 2</string>
     <string name="wall_grey" translatable="false">Grey</string>
     <string name="wall_white_2" translatable="false">White 2</string>
+    <string name="category_art_title">Graphium art</string>
+    <string name="wall_wing" translatable="false">Swallowtail</string>
+    <string name="wall_veins" translatable="false">Wing veins</string>
+    <string name="wall_aurora" translatable="false">Aurora</string>
+    <string name="wall_orbits" translatable="false">Orbits</string>
+    <string name="wall_dunes" translatable="false">Dunes</string>
+    <string name="wall_paper" translatable="false">Ink lines</string>
+    <string name="wall_peaks" translatable="false">Peaks</string>
+    <string name="wall_planet" translatable="false">Planet</string>
+    <string name="wall_monolith" translatable="false">Monolith</string>
 </resources>

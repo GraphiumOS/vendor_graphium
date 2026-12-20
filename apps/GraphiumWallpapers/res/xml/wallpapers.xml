@@ -15,4 +15,15 @@
         <static-wallpaper id="wall_grey" src="@drawable/wall_grey" thumbnail="@drawable/wall_grey_thumb" title="@string/wall_grey" />
         <static-wallpaper id="wall_white_2" src="@drawable/wall_white_2" thumbnail="@drawable/wall_white_2_thumb" title="@string/wall_white_2" />
     </category>
+    <category id="graphium_art" title="@string/category_art_title" thumbnail="@drawable/wall_wing_thumb">
+        <static-wallpaper id="wall_peaks" src="@drawable/wall_peaks" thumbnail="@drawable/wall_peaks_thumb" title="@string/wall_peaks" />
+        <static-wallpaper id="wall_planet" src="@drawable/wall_planet" thumbnail="@drawable/wall_planet_thumb" title="@string/wall_planet" />
+        <static-wallpaper id="wall_monolith" src="@drawable/wall_monolith" thumbnail="@drawable/wall_monolith_thumb" title="@string/wall_monolith" />
+        <static-wallpaper id="wall_wing" src="@drawable/wall_wing" thumbnail="@drawable/wall_wing_thumb" title="@string/wall_wing" />
+        <static-wallpaper id="wall_veins" src="@drawable/wall_veins" thumbnail="@drawable/wall_veins_thumb" title="@string/wall_veins" />
+        <static-wallpaper id="wall_aurora" src="@drawable/wall_aurora" thumbnail="@drawable/wall_aurora_thumb" title="@string/wall_aurora" />
+        <static-wallpaper id="wall_orbits" src="@drawable/wall_orbits" thumbnail="@drawable/wall_orbits_thumb" title="@string/wall_orbits" />
+        <static-wallpaper id="wall_dunes" src="@drawable/wall_dunes" thumbnail="@drawable/wall_dunes_thumb" title="@string/wall_dunes" />
+        <static-wallpaper id="wall_paper" src="@drawable/wall_paper" thumbnail="@drawable/wall_paper_thumb" title="@string/wall_paper" />
+    </category>
 </wallpapers>

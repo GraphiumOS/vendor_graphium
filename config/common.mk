@@ -57,6 +57,13 @@ PRODUCT_PACKAGES += \
     GraphiumWhatsNew
 
 
+# Quick Tap: double tap the back of the phone (Settings > System > Gestures > Quick Tap).
+# Off until the user turns it on. Set TARGET_SUPPORTS_QUICK_TAP=false to leave it out.
+ifneq ($(TARGET_SUPPORTS_QUICK_TAP),false)
+PRODUCT_PACKAGES += \
+    Gquicktap
+endif
+
 # System fonts for Graphium > Extra features > System font (overlay/fonts).
 PRODUCT_PACKAGES += \
     GraphiumFontSerif \
