@@ -1,28 +1,6 @@
-id: 2026122100 (2026-12-21 03:29)
-- SystemUI: depend on GraphiumGlass (glass phase 3 prerequisite)
-- Graphium Glass phase 6: blur behind system dialogs and toasts (View, DecorView, Dialog, ToastPresenter)
-- Glass tiles: long press opens display settings
-- Settings: Graphium Glass page (Frosted, Clear and all glass controls)
-- GraphiumGlass: style switch (off/Clear/Frosted)
-- Graphium Glass phase 2: customization, rim painter, Frosted and Clear tiles
-- GraphiumGlass: add glass blur library (phase 1)
-- core: add graphium_glass_dialog_blur_owned view tag id (glass phase 1)
-- Launcher3: equal dock margins on all sides
-- Settings: Cocoon lock screen settings, remove dynamic bar settings
-- SystemUI: add Cocoon lock screen event pill, remove dynamic bar
-- Gquicktap: Quick Tap for GraphiumOS
-- GraphiumOS: charging animation styles, lock screen clocks and depth wallpapers
-- Launcher3: add home layout lock, icon size and icon packs
-- Settings: charging animation, depth wallpaper and Dynamic Bar options
-- SystemUI: add a Dynamic Bar to the lock screen
-- vendor/graphium: add Gquicktap, new wallpapers and depth wallpapers
-- Gtasks: bump version to 1.0.1
-- Gwidgets: calendar widgets, settings for all widgets and simpler gallery
-- Launcher3: add Gwidgets pin requests without asking
-- Launcher3: add widget stacks
-- Launcher3: feature every Gwidgets widget in the widget picker
-- Launcher3: stack the cards of recent apps
-- Settings: add Quick Settings appearance customization
-- SystemUI: customizable appearance for Quick Settings
-- vendor/graphium: add Gtasks to the build and app updates
-- Initial commit
+id: 2026121900 (2026-12-19 17:48)
+- Gmusicplayer: drop the session when closed while paused
+- GraphiumOS: Launcher3: fix duplicate package line in UnlockZoomAnimator
+- GraphiumOS: Settings: remove the media player size option
+- GraphiumOS: SystemUI: media tile beside the folder, full brightness on manual, QS rows
+- GraphiumOS: update whats_new for 2026121801

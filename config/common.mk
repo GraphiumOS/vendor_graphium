@@ -100,6 +100,3 @@ endif
 PRODUCT_PACKAGES += \
     GraphiumBundledApps
 endif
-
-# Graphium Glass: this build can blur (the stored graphium_glass_style decides whether it does)
-PRODUCT_SYSTEM_EXT_PROPERTIES += ro.graphium.glass.supported=true
