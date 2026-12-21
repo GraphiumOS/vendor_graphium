@@ -100,3 +100,7 @@ endif
 PRODUCT_PACKAGES += \
     GraphiumBundledApps
 endif
+
+# Glauncher, a second home app next to Launcher3 (early version)
+PRODUCT_PACKAGES += \
+    GLauncher
