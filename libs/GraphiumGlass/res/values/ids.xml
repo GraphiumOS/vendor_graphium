@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <item name="graphium_glass_window_controller" type="id" />
-    <item name="graphium_glass_window_source" type="id" />
-    <item name="graphium_glass_window_applied_controller" type="id" />
-</resources>
