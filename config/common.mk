@@ -103,3 +103,5 @@ endif
 
 # Window blur is on by default (Lunaris blur port)
 PRODUCT_SYSTEM_EXT_PROPERTIES += ro.custom.blur.enable=true
+# Graphium Glass: this build can blur (the stored graphium_glass_style decides whether it does)
+PRODUCT_SYSTEM_EXT_PROPERTIES += ro.graphium.glass.supported=true

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="GraphiumGlassBackdropLayout">
+        <attr name="graphiumGlassSource" format="reference" />
+        <attr name="graphiumGlassRadius" format="dimension" />
+        <attr name="graphiumGlassCornerRadius" format="dimension" />
+        <attr name="graphiumGlassTint" format="color" />
+        <attr name="graphiumGlassFallbackColor" format="color" />
+        <attr name="graphiumGlassInvalidateOnPreDraw" format="boolean" />
+        <attr name="graphiumGlassRimEnabled" format="boolean" />
+        <attr name="graphiumGlassRimColor" format="color" />
+        <attr name="graphiumGlassRimStrength" format="float" />
+        <attr name="graphiumGlassRimTopAlpha" format="float" />
+        <attr name="graphiumGlassRimBottomAlpha" format="float" />
+        <attr name="graphiumGlassRimSideAlpha" format="float" />
+        <attr name="graphiumGlassRimEdgeWidth" format="dimension" />
+        <attr name="graphiumGlassRimGlowDepth" format="dimension" />
+        <attr name="graphiumGlassRimGlowAlpha" format="float" />
+        <attr name="graphiumGlassRimCornerWidthScale" format="float" />
+        <attr name="graphiumGlassRimCornerAlphaScale" format="float" />
+        <attr name="graphiumGlassRimCornerTaperPower" format="float" />
+        <attr name="graphiumGlassRimStyle" format="integer" />
+        <attr name="graphiumGlassRimLightAngle" format="float" />
+        <attr name="graphiumGlassRimLightIntensity" format="float" />
+        <attr name="graphiumGlassRimOppositeIntensity" format="float" />
+        <attr name="graphiumGlassRimLightAngleRange" format="float" />
+        <attr name="graphiumGlassRimGlassEdgeWidth" format="dimension" />
+        <attr name="graphiumGlassRimGlassEdgePower" format="float" />
+    </declare-styleable>
+</resources>
