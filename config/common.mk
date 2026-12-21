@@ -100,3 +100,6 @@ endif
 PRODUCT_PACKAGES += \
     GraphiumBundledApps
 endif
+
+# Window blur is on by default (Lunaris blur port)
+PRODUCT_SYSTEM_EXT_PROPERTIES += ro.custom.blur.enable=true
