@@ -1,6 +1,40 @@
-id: 2026121900 (2026-12-19 17:48)
-- Gmusicplayer: drop the session when closed while paused
-- GraphiumOS: Launcher3: fix duplicate package line in UnlockZoomAnimator
-- GraphiumOS: Settings: remove the media player size option
-- GraphiumOS: SystemUI: media tile beside the folder, full brightness on manual, QS rows
-- GraphiumOS: update whats_new for 2026121801
+id: 2026122300 (2026-12-23 05:21)
+- Cocoon: scrolling a long stack goes up until the pill is empty and down until the first card is at the top, then down again puts all in the pill; no going round
+- Cocoon: up to six cards the stack is flat; with more, the last cards overlap and narrow, coming in as the cards come out and going as they go back
+- Cocoon: dragging a card down puts the cards back in the pill; dragging up goes through the cards and round
+- Cocoon: a stack with more cards than fit scrolls by dragging; the overlapped cards show their lower part
+- Lock screen: no swipe down to the notification centre or quick settings; the cards at the end of a stack overlap very little
+- Lock screen: the clock is gone as soon as Cocoon's cards reach the small clock
+- Cocoon: cards behind another show their shape only; hide the indication text whenever the pill is there
+- Cocoon: the curves beside the pill sit closer, 10% higher and 10% thicker
+- Cocoon: the cards at the end of a long stack show more of each other and narrow more
+- Cocoon: the stack comes out from the pill upwards, so it never goes off screen while it opens
+- Lock screen: hide the indication text while Cocoon's cards are out, so it does not show through the pill
+- Lock screen: album art backdrop uses the Bitmap.asImageBitmap extension
+- Cocoon: lower cards with less padding, the last cards of a long stack lie over each other and narrow, the clock goes when the stack reaches up, album art behind the screen with a music card
+- Cocoon: a notification card shows the notification directly, without a row with its own background inside
+- Cocoon: every notification is its own card, not a row inside a card of its app
+- Lock screen: the date chip sits beside the clock at its current size while it shrinks
+- Lock screen: clock size keeps the clock centred and its bottom in place, so it does not cover the date chip
+- Lock screen preview: Cocoon shows a demo timer (icon, time, name, pause)
+- Lock screen preview: show Cocoon's pill between the shortcuts when Cocoon is on
+- Settings: remove Graphium > Wallpaper & style (the original Wallpaper & style is edited instead)
+- Settings: wallpaper editor cards preview the screen (clock font and size, date, shortcuts, Cocoon; home icons and dock)
+- Settings: an entry for the launcher and wallpaper app to open Wallpaper & style
+- Settings: wallpaper cards in a straight row with margins, current wallpaper of the page shown
+- Lock screen: keep the date chip clear of Cocoon cards too
+- Settings: wallpaper editor, readable Apply button and wider option items
+- Settings: wallpaper editor handles a missing current wallpaper
+- Lock screen: import dp in the clock region
+- Settings: Wallpaper & style can pick a picture from the device file browser
+- Settings: Graphium > Wallpaper & style with lock screen and home screen pages (wallpaper cards on an arc, clock font, shortcuts and Cocoon options, cancel and apply)
+- Lock screen: date and weather chip, charging text only in Cocoon, settle-in on wake, notification gap token
+- Lock screen: clock size setting, shortcuts shrink when pressed
+- Settings: lock screen clock size
+- Lock screen: shared design tokens, Cocoon cards read their corner radius from them
+- Cocoon: no lock icon or sensor hole, wave seek bar for music, no second music notification, clock shrinks only as far as the cards need
+- Launcher3: sort the app list by name, newest or category, icons shrink and give a haptic tap when pressed
+- Revert "Add Glauncher, a first version of a second home app"
+- Add Glauncher, a first version of a second home app
+- Settings: hide user management entries while in the System Cloner space
+- System Cloner: fix switching into and out of the clone space, no logout or keyguard dismiss leftovers for it
